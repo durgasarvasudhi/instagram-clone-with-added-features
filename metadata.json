@@ -1,0 +1,6 @@
+{
+  "name": "Instagram Clone",
+  "description": "A modern Instagram clone featuring stories, direct messages, feed, profiles, search, a Gemini AI assistant, end-to-end encryption (E2EE), screenshot interceptors, and profile search tracking alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
